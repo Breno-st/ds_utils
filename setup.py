@@ -5,7 +5,7 @@ HERE = pathlib.Path(__file__).parent
 
 PACKAGE_NAME = 'data_st'
 AUTHOR = 'Breno Tiburcio'
-AUTHOR_EMAIL = 'b_tiburcio@hotmail.com'
+AUTHOR_EMAIL = 'breno@stiburcio.com'
 URL = 'https://github.com/breno-st/ds_utils'
 DOWNLOAD_URL = 'https://github.com/breno-st/ds_utils'
 
@@ -21,6 +21,7 @@ LONG_DESC_TYPE = "text/markdown"
 INSTALL_REQUIRES = ['numpy'
       , 'pandas>=0.23.4'
       , 'scipy'
+      , 'mpmath'
       , 'matplotlib'
       , 'scikit-learn'
       , 'scikit-plot>=0.3.7'
@@ -28,6 +29,12 @@ INSTALL_REQUIRES = ['numpy'
       , 'collections-extended'
 
 ]
+
+# The linguistic package needs NLP libraries that the other packages do not:
+#   pip install ".[linguistic]"
+EXTRAS_REQUIRE = {
+      'linguistic': ['nltk', 'gensim']
+}
 
 CLASSIFIERS = [
       'Programming Language :: Python :: 3'
@@ -48,6 +55,7 @@ setup(name=PACKAGE_NAME,
       download_url=DOWNLOAD_URL,
       python_requires=PYTHON_REQUIRES,
       install_requires=INSTALL_REQUIRES,
+      extras_require=EXTRAS_REQUIRE,
       #packages=find_packages(),
       package_dir={"": "src"},
       packages=find_packages(where="src")
