@@ -1,1 +1,1 @@
-Just a test
+Small, self-contained Python utilities for data science and numerical analysis: spline curve fitting, rational interpolation, bagging classifiers, nested cross-validation, and word-vector and language-model basics. Study and reference code; see the repository README for contents and installation.
