@@ -17,6 +17,11 @@
 * :function:`.aaa`
 """
 
+# Third-party code: parts of this module, including BarycentricRational and its
+# helper functions, are adapted from baryrat (https://github.com/c-f-h/baryrat),
+# Copyright (c) 2019-2022, Clemens Hofreither, BSD-2-Clause licence.
+# The licence text is reproduced in THIRD_PARTY_NOTICES.md at the repository root.
+
 # Plot
 import matplotlib.pyplot as plt
 # General
