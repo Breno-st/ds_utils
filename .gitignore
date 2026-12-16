@@ -1,3 +1,38 @@
 dist/*
 *.ipynb
 *.xslb
+
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+build/
+
+# Jupyter
+.ipynb_checkpoints/
+
+# Environments and secrets
+.venv/
+venv/
+.env
+.env.*
+!.env.example
+
+# Editors and logs
+.vscode/
+*.log
+
+# Data, trained models and corpora (kept locally, not distributed; see README)
+corpora/
+house_prices.csv
+word2vec.model
+bigramsEN.dat
+src/num_analysis/cur_data
+src/num_analysis/cur_data.csv
+src/num_analysis/cur_data_50
+src/num_analysis/cur_data_90
+
+# Placeholders for future development (kept locally, not published)
+src/dt_analysis/
+src/pattern_mining/
+src/linguistic/translation_system.py
