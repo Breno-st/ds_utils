@@ -1,5 +1,5 @@
 import semantic_vector as sv
-import sentimental_analysis as sa
+import bigram_language_model as blm
 
 import time
 from nltk.corpus import stopwords
@@ -22,7 +22,7 @@ if __name__ == "__main__":
 	# support = 3
 
 	# # Tokenizing corpus
-	# train_tk, train_sents_tkd, train_tk_freq = sa.tokenize(train_corpus, support, True)
+	# train_tk, train_sents_tkd, train_tk_freq = blm.tokenize(train_corpus, support, True)
 
 	# # Tokenized vocabulary
 	# vocab = Vocabulary(train_sents_tkd, unk_cutoff=support)
@@ -42,7 +42,7 @@ if __name__ == "__main__":
 	# # check: https://www.nltk.org/api/nltk.lm.html?highlight=vocabulary#module-nltk.lm.vocabulary
 	# lm = MLE(2)
 	# lm.fit(train_tkd_pad_bi, vocab)
-	# word_prob = sa.nextword_prob("<s>", lm)
+	# word_prob = blm.nextword_prob("<s>", lm)
 
 	# # Laplace Smoothening (by nltk class)
 	# # lpc = Laplace(2)
@@ -50,7 +50,7 @@ if __name__ == "__main__":
 
 	# # built (by class built above)
 
-	# mlm = sa.My_language_model(train_tkd_pad_bi, train_tkd_pad_bi, vocab) # flat_pad, n, support
+	# mlm = blm.My_language_model(train_tkd_pad_bi, train_tkd_pad_bi, vocab) # flat_pad, n, support
 	# mlm.nxt_words("<s>")
 	# mlt.perplexity(test)
 

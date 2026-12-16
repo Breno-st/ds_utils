@@ -1,4 +1,4 @@
-"""Sentimental analysis
+"""Bigram language model and text pre-processing
 * :class:`.My_language_model`
 * :function:`.tokenize`
 * :function:`.processing_functions`
