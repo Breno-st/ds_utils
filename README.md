@@ -4,6 +4,15 @@ Small, self-contained Python utilities for data science and numerical analysis t
 
 > **Status.** Study and reference code. The modules are independent of each other, there is no test suite, and some docstrings still carry to-do notes. No datasets or trained models are included. Not intended for production use.
 
+## Why I wrote it
+
+Every course in my MSc asked for the algorithms to be written from scratch, and some of them,
+nested cross-validation for example, were only discussed in class. I wrote my own versions and
+shaped their inputs and outputs the way I found most suitable, so that I can plug them straight
+into my own projects and way of thinking. That is why this is not a generic library and does not
+try to compete with the public ones: it is the set of tools I built to understand the methods and
+then reuse.
+
 ## What is inside
 
 | Package | Contents |
